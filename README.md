@@ -9,7 +9,8 @@ Patterns behind the hybrid semantic search I designed for **[Tur.com](https://ww
 > **Note.** Every sample here was written from scratch, independently, for this portfolio. None of it is client code, and it contains no client data, schemas, credentials or infrastructure details. The samples show general, widely used engineering patterns, simplified to illustrate my approach; the real implementations belong to the client and stay private. External services (Elasticsearch, Redis, the embeddings API) sit behind small interfaces with in-memory fakes, so everything here compiles and runs with no credentials.
 
 **Results:** offline, on 66 evaluation queries, nDCG@5 0.41 → 0.75 and zero-result queries 31 → 0. In production: no-result searches 15% → 2.9%, +26% clicks per search, nDCG@5 0.59 → 0.82 on 1,057 real searches, cached search ~35 ms.
-Full case study: [horacioparisotto.com](https://horacioparisotto.com/)
+Full case study: [horacioparisotto.com](https://horacioparisotto.com/)<br>
+Write-up: [Eval-driven hybrid search: how an LLM judge took the top result from 72% to 86% relevant](https://horacioparisotto.com/blog/eval-driven-hybrid-search.html) · [AI synonyms with a judge in the loop](https://horacioparisotto.com/blog/ai-synonyms-llm-judge.html)
 
 ```bash
 go test ./...
